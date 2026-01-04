@@ -2,85 +2,66 @@ import { ProjectItem } from "../types";
 
 export const projectsData: ProjectItem[] = [
   {
-    title: "Hirrd",
+    title: "Green Campus",
     description:
-      "A modern job portal application connecting talent with opportunities",
-    image: "hirrd.png",
-    tech: ["React", "Node.js", "MongoDB", "Express"],
-    github: "https://youtu.be/2XF-HgauItk?si=xnuz7_gpUVBBgdW6",
-    live: "https://youtu.be/2XF-HgauItk?si=xnuz7_gpUVBBgdW6",
+      "A MERN-based sustainability platform addressing food waste, donations, and volunteering on college campuses",
+    image: "green-campus.png",
+    tech: [
+      "React",
+      "Tailwind CSS",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+    ],
+    github: "https://lnkd.in/ghDZAjg5",
+    live: "https://lnkd.in/gEYNm8Kh",
     details: {
       problem:
-        "Traditional job boards lack modern features and user experience",
+        "College campuses struggle with food waste, untracked donations, and fragmented volunteering systems",
       solution:
-        "Built a streamlined job portal with real-time updates and intelligent matching",
+        "Built a production-ready MERN platform with role-based access to manage surplus food, donations, e-waste, and volunteer activities",
       features: [
-        "Real-time job notifications",
-        "AI-powered job matching",
-        "Advanced search filters",
-        "Application tracking system",
+        "Role-based access (Student, NGO, Mess Staff)",
+        "Surplus food posting and claiming workflow",
+        "Donations and e-waste management",
+        "Volunteer events with points & leaderboard",
+        "Real-time impact dashboard",
       ],
-      impact: "Helping thousands of job seekers find their dream positions",
+      impact:
+        "Designed for real campus use and demonstrates production-level RBAC and system workflows",
     },
   },
   {
-    title: "Schedulrr",
-    description: "A Calendly clone for seamless meeting scheduling",
-    image: "schedulrr.png",
-    tech: ["Next.js", "TypeScript", "Prisma", "tRPC"],
-    github: "https://youtu.be/glAC7d-TYSM?si=KW5Wrdeh5uVPpu7c",
-    live: "https://youtu.be/glAC7d-TYSM?si=KW5Wrdeh5uVPpu7c",
+    title: "Talkmate",
+    description:
+      "A full-stack real-time communication app with chat, video calling, and social features",
+    image: "talkmate.png",
+    tech: [
+      "React",
+      "Tailwind CSS",
+      "TanStack Query",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+      "Stream API",
+    ],
+    github: "https://lnkd.in/dKP6HUBv",
+    live: "https://lnkd.in/dR93iX6y",
     details: {
-      problem: "Complex meeting scheduling across time zones",
+      problem:
+        "Most real-time communication apps lack seamless onboarding and customization",
       solution:
-        "Created an intuitive scheduling platform with automated time zone handling",
+        "Built a scalable real-time platform using modern full-stack architecture",
       features: [
-        "Multiple calendar integration",
-        "Custom availability rules",
-        "Automated reminders",
-        "Team scheduling",
+        "JWT-based authentication & onboarding",
+        "Real-time chat & video calling (Stream API)",
+        "Friends system with presence",
+        "32 customizable UI themes",
       ],
-      impact: "Reduced meeting scheduling time by 80% for users",
-    },
-  },
-  {
-    title: "Zcrum",
-    description: "A Jira-inspired project management solution",
-    image: "zcrum.png",
-    tech: ["React", "Redux", "Node.js", "PostgreSQL"],
-    github: "https://youtu.be/R5dBYINNouY?si=9x7lSDuqwJ0ojtIg",
-    live: "https://youtu.be/R5dBYINNouY?si=9x7lSDuqwJ0ojtIg",
-    details: {
-      problem: "Need for a simplified project management tool for small teams",
-      solution:
-        "Developed a streamlined alternative to complex enterprise tools",
-      features: [
-        "Kanban and Scrum boards",
-        "Sprint planning",
-        "Time tracking",
-        "Performance analytics",
-      ],
-      impact: "Helping teams increase productivity by 40%",
-    },
-  },
-  {
-    title: "Reflct",
-    description: "A minimalist journaling application",
-    image: "reflct.png",
-    tech: ["Next.js", "Tailwind CSS", "Supabase"],
-    github: "https://youtu.be/R5dBYINNouY?si=9x7lSDuqwJ0ojtIg",
-    live: "https://youtu.be/R5dBYINNouY?si=9x7lSDuqwJ0ojtIg",
-    details: {
-      problem: "Digital journaling apps are often cluttered and complex",
-      solution:
-        "Created a clean, focused writing experience with powerful features",
-      features: [
-        "Markdown support",
-        "Daily prompts",
-        "Mood tracking",
-        "Privacy-focused design",
-      ],
-      impact: "Helping users maintain consistent journaling habits",
+      impact:
+        "Showcases real-time systems, clean architecture, and scalable frontend patterns",
     },
   },
 ];

@@ -1,46 +1,36 @@
-import { TimelineItem } from '../types';
+import { TimelineItem } from "../types";
 
 export const timelineData: TimelineItem[] = [
   {
-    year: '2024 - Present',
-    title: 'Founder',
-    company: 'RoadsideCoder',
-    description: 'Teacher on YouTube and Freelance Developer',
-    icon: 'work'
+    year: "2025",
+    title: "Full-Stack Web Development Intern",
+    company: "Bluestock Fintech Pvt. Ltd.",
+    description:
+      "Built an AI-powered finance platform using React, Next.js, Supabase, Prisma, and Clerk with real-time sync, secure authentication, and automated backend workflows.",
+    icon: "work",
   },
   {
-    year: '2021 - 2024',
-    title: 'Software Engineer',
-    company: 'Cars24',
-    description: 'Full Stack Development with React, Node.js, and AWS',
-    icon: 'work'
+    year: "2024 - Present",
+    title: "Full-Stack Developer (Projects)",
+    company: "Personal & Academic Projects",
+    description:
+      "Developed production-grade applications including Green Campus (MERN sustainability platform) and Talkmate (real-time chat & video calling app) focusing on clean architecture and real-world workflows.",
+    icon: "work",
   },
   {
-    year: '2021',
-    title: 'Frontend Developer',
-    company: 'Incredible.dev',
-    description: 'Building modern web applications with React and TypeScript',
-    icon: 'work'
+    year: "2022 - 2026",
+    title: "Bachelor of Technology (Information Technology)",
+    company: "Rajasthan Technical University, Kota",
+    description:
+      "Focused on full-stack development, DBMS, and Data Structures & Algorithms. CGPA: 7.32/10.",
+    icon: "education",
   },
   {
-    year: '2021',
-    title: 'DevOps Engineer',
-    company: 'BNP Paribas',
-    description: 'Managing cloud infrastructure and CI/CD pipelines',
-    icon: 'work'
+    year: "2018 - 2020",
+    title: "Senior Secondary Education (Class XII)",
+    company: "Jawahar Navodaya Vidyalaya, Bharatpur",
+    description:
+      "Completed Class XII with 90.20% and Class X with 90.80%, building a strong academic foundation.",
+    icon: "education",
   },
-  {
-    year: '2019 - 2021',
-    title: 'Master of Computer Applications',
-    company: 'VIT Vellore',
-    description: 'Focused on advanced computing and software development',
-    icon: 'education'
-  },
-  {
-    year: '2016 - 2019',
-    title: 'Bachelor of Computer Applications',
-    company: 'VSICS',
-    description: 'Foundation in computer science and programming',
-    icon: 'education'
-  }
 ];
